@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Trab1.css">
+</head>
+
+<body>
+    <header class="main-header">
+    <div class="header-container">
+
+        <div class="logo-area">
+            <img src="logo.png" alt="Logo Tadallas Mavericks">
+            <div class="titulo">
+                <h1>Tadallas Mavericks</h1>
+                <h2>O Colossal do Texas<br>
+                    Victor Dutra
+                </h2>
+            </div>
+        </div>
+
+        <nav class="menu">
+        <a href="#" onclick="irHome()">Home</a>
+        <a href="#" onclick="abrirModal(event)">Jogadores</a>           
+        <a href="#" onclick="mostrarUniformes()">Uniformes</a>
+        </nav>
+
+    </div>
+</header>
+    <div class="container" id="containerJogadores">
+        <div class="card">
+            <img id="imgJogador" src="CF.png" alt="Jogador">
+            <h2 class="nome">Cooper Flagg</h2>
+            <p class="numero">Número:32</p>
+            <p class="idade">Idade:19 anos</p>
+            <p class="altura">Altura:2,06m</p>
+            <p class="posicao">Posição:Ala</p>
+            <p class="nacionalidade">Nacionalidade:Estado-Unidense</p>
+        </div>
+        <div class="card">
+            <img id="imgJogador" src="i.png" alt="Jogador">
+            <h2 class="nome">Kyrie Irving</h2>
+            <p class="numero">Número:11</p>
+            <p class="idade">Idade:34 anos</p>
+            <p class="altura">Altura:1,88m</p>
+            <p class="posicao">Posição:Ala-armador</p>
+            <p class="nacionalidade">Nacionalidade:Australiano</p>
+        </div>
+        <div class="card">
+            <img id="imgJogador" src="victor-removebg-preview.png" alt="Jogador">
+            <h2 class="nome">Victor Dutra</h2>
+            <p class="numero">Número:18</p>
+            <p class="idade">Idade:27 anos</p>
+            <p class="altura">Altura:1,77m</p>
+            <p class="posicao">Posição:Armador</p>
+            <p class="nacionalidade">Nacionalidade:Brasileiro</p>
+            </div>
+        <div class="card">
+            <img id="imgJogador" src="DG.png" alt="Jogador">
+            <h2 class="nome">Daniel Gafford</h2>
+            <p class="numero">Número:21</p>
+            <p class="idade">Idade:27 anos</p>
+            <p class="altura">Altura:2,08m</p>
+            <p class="posicao">Posição:Pivô/Ala</p>
+            <p class="nacionalidade">Estado-Unidense</p>
+        </div>
+        <div class="card">
+            <img id="imgJogador" src="pj.png" alt="Jogador">
+            <h2 class="nome">P.J Washington</h2>
+            <p class="numero">Número:25</p>
+            <p class="idade">Idade:27 anos</p>
+            <p class="altura">Altura:2,01m</p>
+            <p class="posicao">Posição:Ala-pivô</p>
+            <p class="nacionalidade">Nacionalidade:Estado-Unidense</p>
+        </div>
+        <div class="card">
+            <img id="imgJogador" src="KT.png" alt="Jogador">
+            <h2 class="nome">Klay Thompson</h2>
+            <p class="numero">Número:31</p>
+            <p class="idade">Idade:36 anos</p>
+            <p class="altura">Altura:1,96m</p>
+            <p class="posicao">Posição:Ala/Armador</p>
+            <p class="nacionalidade">Nacionalidade:Estado-Unidense</p>
+        </div>
+    </div>
+    <div id="uniformesSection" class="uniformes" style="display: none;">
+    <h2>Uniformes do Time 25/26</h2>
+
+    <div class="carrossel">
+        <button onclick="voltarUniforme()">⬅️</button>
+
+        <img id="imgUniforme" src="Uni1-removebg-preview.png" alt="Uniformes">
+
+        <button onclick="proximoUniforme()">➡️</button>
+    </div>
+    <button onclick="voltarJogadores()" class="btn-voltar">⬅️ Voltar</button>
+</div>
+
+    <!--Formulário-->
+    <div class="formulario" id="forms">
+        <h3>Adicionar Jogador:</h3>
+    <input type="text" id="nome" placeholder="Nome"><br>
+    <input type="number" id="numero" placeholder="Número"><br>
+    <input type="number" id="idade" placeholder="Idade"><br>
+    <input type="number" id="altura" placeholder="Altura"><br>
+    <input type="text" id="posicao" placeholder="Posição"><br>
+    <input type="text" id="nacionalidade" placeholder="Nacionalidade"><br>
+    <input type="text" id="imagem" placeholder="URL da imagem"><br>
+
+    <button onclick="adicionarJogador()">Adicionar</button>
+    </div>
+    <div id="modal-jogadores" class="modal">
+    
+    <div class="modal-conteudo">
+        <span class="fechar" onclick="fecharModal()">&times;</span>
+        
+        <h2>Jogadores da equipe</h2>
+        
+        <ul>
+    <strong>Armadores</strong>
+    <li>Kyrie Irving</li>
+    <li>Klay Thompson</li>
+    <li>Brandon Williams</li>
+    <li>Ryan Nembhard</li>
+    <li>AJ Johnson</li>
+    <li>Max Christie</li><br>
+
+    <strong>Alas</strong>
+    <li>Naji Marshall</li>
+    <li>Caleb Martin</li>
+    <li>Khris Middleton</li>
+    <li>Cooper Flagg</li><br>
+
+    <strong>Ala-pivôs</strong>
+    <li>P.J Washington</li>
+    <li>Marvin Bagley III</li>
+    <li>Daniel Gafford</li><br>
+
+    <strong>Pivôs</strong>
+    <li>Dereck Lively II</li>
+    <li>Dwight Powell</li>
+    <li>Moussa Cisse</li>
+        </ul>
+    </div>
+
+</div>
+
+
+    <div class="overlay" id="overlay"></div>
+    <script src="Trab1.js"></script>
+    
+
+
+</body>
+
+</html>
